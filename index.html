@@ -275,7 +275,7 @@ section{scroll-margin-top:80px}
 @media (max-width:1200px){.card{grid-column:span 4}.card.big{grid-column:span 8}}
 .card:focus-visible .cover{outline:2px solid var(--warm);outline-offset:4px}
 .cover{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--surface)}
-.card.big .cover{aspect-ratio:16/10}
+.card.big .cover,.card.ancha .cover{aspect-ratio:16/10}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .9s var(--ease),filter .5s;filter:brightness(.88)}
 .card:hover .cover img,.reel:hover .cover img,.spot:hover .cover img,.made:hover .cover img{transform:scale(1.07);filter:brightness(1)}
 .cover img.hq{transform:scale(1.34)}
@@ -338,6 +338,9 @@ section{scroll-margin-top:80px}
 /* Social voice (20-12-2026, Mariate): titular arriba y texto debajo, alineado a la izquierda y con líneas largas (menos líneas, menos alto) */
 #hago{padding-top:100px}
 #hago + #campanas{padding-top:110px}
+/* Título «Últimas campañas social first» más pequeño (20-12-2026, Mariate: «no como todo el título») */
+#campanas .sec-head h2{font-size:clamp(38px,5vw,76px);line-height:.95}
+#campanas .sec-head h2 em{font-style:normal;color:var(--warm)}
 .do-lead{display:grid;gap:14px}
 .do-lead p:first-child{color:var(--ink);font-weight:500}
 .do .sec-head .do-lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.7;max-width:34em}
@@ -374,13 +377,14 @@ section{scroll-margin-top:80px}
 .tv-head h2{font-family:"VT323",var(--f-mono);font-weight:400;font-size:clamp(56px,8vw,120px);line-height:.85;margin:0;color:#F2C46D;text-shadow:0 0 18px rgb(242 196 109 / .35);text-transform:uppercase}
 .tv-head p{margin:0;color:#B4A78F;max-width:30em}
 .tv-head .ch{font-family:"VT323",monospace;font-size:24px;color:#7FD1A8;display:block;margin-bottom:10px;letter-spacing:.06em}
-.spots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.spots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+@media (max-width:1100px){.spots{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .spot{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:12px;min-width:0}
 .spot .cover{aspect-ratio:4/3;border-radius:22px / 18px;border:6px solid #2B2620;box-shadow:inset 0 0 40px rgb(0 0 0 / .6),0 10px 30px rgb(0 0 0 / .4);background:#000}
 .spot .cover img{filter:sepia(.25) contrast(1.05) saturate(.9);border-radius:16px / 12px}
 .spot .cover::after{content:"";position:absolute;inset:0;border-radius:16px / 12px;background:radial-gradient(ellipse at center,transparent 55%,rgb(0 0 0 / .55));pointer-events:none}
-.spot b{font-family:"VT323",monospace;font-weight:400;font-size:30px;line-height:1;color:#F2EAD8;text-transform:uppercase}
-.spot small{display:block;color:#B4A78F;font-size:14px}
+.spot b{font-family:"VT323",monospace;font-weight:400;font-size:24px;line-height:1;color:#F2EAD8;text-transform:uppercase}
+.spot small{display:block;color:#B4A78F;font-size:13px}
 .spot .award{color:#F2C46D}
 .spot:focus-visible .cover{outline:2px solid #F2C46D}
 @media (max-width:860px){.tv-head{grid-template-columns:1fr}.spots{grid-template-columns:1fr 1fr}}
@@ -538,7 +542,7 @@ dialog[open]{animation:open .5s var(--ease)}
   <!-- ÚLTIMAS CAMPAÑAS SOCIAL FIRST (pestañas por marca) -->
   <section class="sec in" id="campanas">
     <div class="sec-head" style="margin:0 0 24px">
-      <h2 class="d rv" data-en="Latest social-first campaigns">Últimas campañas social first</h2>
+      <h2 class="d rv" data-en="Latest published &lt;em&gt;social-first&lt;/em&gt; campaigns">Últimas campañas <em>social first</em> publicadas</h2>
       <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
         <div class="filters" id="reel-tabs" role="group" aria-label="Elegir marca"></div>
         <div class="scroller-nav"><button type="button" id="r-prev" aria-label="Anteriores">←</button><button type="button" id="r-next" aria-label="Siguientes">→</button></div>
@@ -1876,13 +1880,33 @@ const cardHTML = g => {
   const anio = n > 1 ? rangoDe(g) : c.anio;
   return `<button type="button" class="card rv${g.items.some(([x]) => x.destacado)?" big":""}" data-i="${i}" data-area="${esc(areas)}">
     <div class="cover">${coverHTML(c)}
-      <div class="badge"><span>${esc(etiqueta)} · ${esc(anio)}</span>${c.premio&&n===1?`<span class="award">${esc(c.premio)}</span>`:""}</div>
       ${g.items.some(([x]) => hasVideo(x))?`<span class="play">${PLAY}</span>`:""}
     </div>
-    <div class="meta"><div class="t"><div class="brand">${esc(nombreTarjeta(g, c))}</div>${ROL_TARJETA[g.k] ? `<div class="rol-t">${esc(ROL_TARJETA[g.k][EN ? 1 : 0])}</div>` : ""}<div class="idea">${esc(TARJETA[g.k]?.idea ? TARJETA[g.k].idea[EN ? 1 : 0] : plain(c.idea))}</div></div>${kpi}</div>
+    <div class="meta"><div class="t"><div class="brand">${esc(nombreTarjeta(g, c))}</div><div class="idea">${esc(TARJETA[g.k]?.idea ? TARJETA[g.k].idea[EN ? 1 : 0] : plain(c.idea))}</div></div>${kpi}</div>
   </button>`;
 };
 $("#grid").innerHTML = GRUPOS.map(cardHTML).join("");
+/* Tamaños variados en Trabajo (20-12-2026, Mariate: «que unas sean más grandes que otras, para que haya dinamismo»).
+   Reparte las tarjetas visibles en filas de 12 columnas: las destacadas ocupan media fila y el resto alterna filas de 4 y de 3 tarjetas. */
+const tamanosTrabajo = () => {
+  const cards = [...document.querySelectorAll("#grid .card")].filter(c => !c.classList.contains("hide"));
+  const ancho = innerWidth;
+  if (ancho <= 980) { cards.forEach(c => { c.style.gridColumn = ""; c.classList.remove("ancha"); }); return; }
+  const grande = ancho > 1200 ? 6 : 8, peq = ancho > 1200 ? [3, 4] : [4, 6];
+  let libre = 12, fila = 0, prev = null;
+  cards.forEach(c => {
+    let w = c.classList.contains("big") ? grande : peq[fila % 2];
+    if (w > libre) {
+      if (!c.classList.contains("big") && libre >= peq[0]) w = libre;
+      else { if (prev && libre < 12) { prev.dataset.w = +prev.dataset.w + libre; prev.style.gridColumn = `span ${prev.dataset.w}`; prev.classList.toggle("ancha", prev.dataset.w >= 6); } libre = 12; fila++; w = c.classList.contains("big") ? grande : peq[fila % 2]; }
+    }
+    c.dataset.w = w; c.style.gridColumn = `span ${w}`; c.classList.toggle("ancha", w >= 6);
+    libre -= w; prev = c;
+    if (libre === 0) { libre = 12; fila++; }
+  });
+};
+tamanosTrabajo();
+addEventListener("resize", tamanosTrabajo);
 $("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if(c) openCase(+c.dataset.i); });
 const tipos = ["Todo", "Dirección creativa social first", "Estrategia y dirección de marca", "Campañas y lanzamientos"];
 $("#filters").innerHTML = tipos.map((t,i) => `<button type="button" class="chip" data-t="${esc(t)}" aria-pressed="${i===0}">${esc(tt(t))}</button>`).join("");
@@ -1890,6 +1914,7 @@ $("#filters").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if(!b) return;
   document.querySelectorAll("#filters .chip").forEach(x => x.setAttribute("aria-pressed", x===b));
   document.querySelectorAll(".card").forEach(c => c.classList.toggle("hide", b.dataset.t!=="Todo" && !c.dataset.area.split("|").includes(b.dataset.t)));
+  tamanosTrabajo();
 });
 
 /* ---------- marcas creadas ---------- */

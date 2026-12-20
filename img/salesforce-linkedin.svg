@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" font-family="Inter Tight, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="900" fill="#0F1B2D"/>
+  <circle cx="1040" cy="140" r="260" fill="#0A66C2" opacity=".18"/>
+  <circle cx="160" cy="820" r="220" fill="#0A66C2" opacity=".12"/>
+  <!-- Post de LinkedIn genérico -->
+  <g transform="translate(300 90)">
+    <rect width="600" height="720" rx="22" fill="#FFFFFF"/>
+    <circle cx="62" cy="66" r="30" fill="#0A66C2"/>
+    <rect x="108" y="44" width="200" height="16" rx="8" fill="#1D2226"/>
+    <rect x="108" y="72" width="140" height="12" rx="6" fill="#9AA3AB"/>
+    <rect x="490" y="48" width="78" height="32" rx="16" fill="none" stroke="#0A66C2" stroke-width="3"/>
+    <text x="529" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#0A66C2">+ Seguir</text>
+    <rect x="32" y="126" width="536" height="14" rx="7" fill="#3A4147"/>
+    <rect x="32" y="152" width="500" height="14" rx="7" fill="#3A4147"/>
+    <rect x="32" y="178" width="380" height="14" rx="7" fill="#3A4147"/>
+    <rect x="0" y="214" width="600" height="330" fill="#E8EEF4"/>
+    <rect x="70" y="270" width="250" height="26" rx="13" fill="#0A66C2"/>
+    <rect x="70" y="312" width="420" height="40" rx="8" fill="#1D2226"/>
+    <rect x="70" y="362" width="340" height="40" rx="8" fill="#1D2226"/>
+    <rect x="70" y="436" width="180" height="16" rx="8" fill="#6B7780"/>
+    <circle cx="44" cy="578" r="12" fill="#0A66C2"/>
+    <circle cx="62" cy="578" r="12" fill="#DF704D"/>
+    <circle cx="80" cy="578" r="12" fill="#44712E"/>
+    <text x="104" y="584" font-size="17" fill="#5E6870">+36 K interacciones</text>
+    <text x="568" y="584" text-anchor="end" font-size="17" fill="#5E6870">Engagement 9,93%</text>
+    <line x1="24" y1="612" x2="576" y2="612" stroke="#E0E3E6" stroke-width="2"/>
+    <text x="80" y="668" text-anchor="middle" font-size="18" font-weight="600" fill="#5E6870">Recomendar</text>
+    <text x="230" y="668" text-anchor="middle" font-size="18" font-weight="600" fill="#5E6870">Comentar</text>
+    <text x="380" y="668" text-anchor="middle" font-size="18" font-weight="600" fill="#5E6870">Compartir</text>
+    <text x="520" y="668" text-anchor="middle" font-size="18" font-weight="600" fill="#5E6870">Enviar</text>
+  </g>
+</svg>

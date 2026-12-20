@@ -335,14 +335,14 @@ section{scroll-margin-top:80px}
 .do-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .do .sec-head h2{font-size:clamp(52px,6.6vw,108px);max-width:16em}
 .do .sec-head{align-items:start}
-/* Social voice (20-12-2026, Mariate): titular arriba y texto debajo, desplazado hacia el centro-derecha y más ancho, con menos hueco */
+/* Social voice (20-12-2026, Mariate): titular arriba y texto debajo, alineado a la izquierda y con líneas largas (menos líneas, menos alto) */
 #hago{padding-top:100px}
 #hago + #campanas{padding-top:110px}
-@media (min-width:900px){.do .sec-head{display:block;margin-bottom:0}.do-lead{width:min(100%,780px);margin:44px 0 0 auto;margin-right:clamp(0px,6vw,120px)}.do .sec-head .do-lead p{max-width:none}}
 .do-lead{display:grid;gap:14px}
 .do-lead p:first-child{color:var(--ink);font-weight:500}
 .do .sec-head .do-lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.7;max-width:34em}
 .do .sec-head p.do-lead{font-size:clamp(19px,1.7vw,24px);line-height:1.75;max-width:34em}
+@media (min-width:900px){.do .sec-head{display:block;margin-bottom:0}#hago .do-lead{margin:36px 0 0;max-width:1180px}.do .sec-head .do-lead p{max-width:none}}
 .mk{white-space:nowrap;color:var(--ink);font-weight:500;padding:.32em .62em;margin:0 -.08em 0 .06em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 60' preserveAspectRatio='none'%3E%3Cpath d='M14 34C10 16 62 5 112 6c48 1 86 10 82 28-4 17-58 22-104 20C42 52 6 46 8 30 9 20 30 12 52 9' fill='none' stroke='%23CDBB9E' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat}
 .do .sec-head h2 em{font-style:normal;color:var(--warm)}
 .do-grid div{padding:28px 28px 0 0;min-width:0}

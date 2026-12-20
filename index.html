@@ -335,6 +335,10 @@ section{scroll-margin-top:80px}
 .do-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
 .do .sec-head h2{font-size:clamp(52px,6.6vw,108px);max-width:16em}
 .do .sec-head{align-items:start}
+/* Social voice en dos columnas: titular a la izquierda, texto a la derecha (20-12-2026, Mariate: «queda volando, mucho hueco negro») */
+#hago{padding-top:100px}
+#hago + #campanas{padding-top:110px}
+@media (min-width:900px){.do .sec-head{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(40px,6vw,110px);align-items:center;margin-bottom:0}.do .sec-head h2{font-size:clamp(56px,6.4vw,104px)}.do .sec-head .do-lead p{max-width:none}}
 .do-lead{display:grid;gap:14px}
 .do-lead p:first-child{color:var(--ink);font-weight:500}
 .do .sec-head .do-lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.7;max-width:34em}

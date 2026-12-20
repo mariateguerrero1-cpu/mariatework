@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mariatework.com/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariatework.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariatework.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariatework.com/"/>
+  </url>
+  <url>
+    <loc>https://mariatework.com/?lang=en</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mariatework.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mariatework.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mariatework.com/"/>
+  </url>
+  <url>
+    <loc>https://mariatework.com/aitana/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://mariatework.com/legado-iberico/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://mariatework.com/wacom/</loc>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+</urlset>

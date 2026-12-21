@@ -276,6 +276,9 @@ section{scroll-margin-top:80px}
 .card:focus-visible .cover{outline:2px solid var(--warm);outline-offset:4px}
 .cover{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--surface)}
 .card.big .cover,.card.ancha .cover{aspect-ratio:16/10}
+/* Portada de IHOP: que se lea «Pancakes, not tortitas» (21-12-2026) */
+.card .cover img[src="img/ihop-4.jpg"]{object-position:center 96%}
+.card:has(img[src="img/ihop-4.jpg"]) .play{left:14px;right:auto}
 .cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.02);transition:transform .9s var(--ease),filter .5s;filter:brightness(.88)}
 .card:hover .cover img,.reel:hover .cover img,.spot:hover .cover img,.made:hover .cover img{transform:scale(1.07);filter:brightness(1)}
 .cover img.hq{transform:scale(1.34)}
@@ -340,7 +343,7 @@ section{scroll-margin-top:80px}
 #hago + #campanas{padding-top:110px}
 /* Título «Últimas campañas social first» más pequeño (20-12-2026, Mariate: «no como todo el título») */
 #campanas .sec-head h2{font-size:clamp(38px,5vw,76px);line-height:.95}
-#campanas .sec-head h2 em{font-style:normal;color:var(--warm)}
+#campanas .sec-head h2 em,#cuentas .sec-head h2 em{font-style:normal;color:var(--warm)}
 .do-lead{display:grid;gap:14px}
 .do-lead p:first-child{color:var(--ink);font-weight:500}
 .do .sec-head .do-lead p{margin:0;font-size:clamp(18px,1.6vw,22px);line-height:1.7;max-width:34em}
@@ -544,7 +547,7 @@ dialog[open]{animation:open .5s var(--ease)}
   <!-- ÚLTIMAS CAMPAÑAS SOCIAL FIRST (pestañas por marca) -->
   <section class="sec in" id="campanas">
     <div class="sec-head" style="margin:0 0 24px">
-      <h2 class="d rv" data-en="Latest published &lt;em&gt;social-first&lt;/em&gt; campaigns">Últimas campañas <em>social first</em> publicadas</h2>
+      <h2 class="d rv" data-en="Latest &lt;em&gt;social-first&lt;/em&gt; posts">Últimas publicaciones <em>social first</em></h2>
       <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
         <div class="filters" id="reel-tabs" role="group" aria-label="Elegir marca"></div>
         <div class="scroller-nav"><button type="button" id="r-prev" aria-label="Anteriores">←</button><button type="button" id="r-next" aria-label="Siguientes">→</button></div>
@@ -556,7 +559,7 @@ dialog[open]{animation:open .5s var(--ease)}
   <!-- CUENTAS QUE LIDERO HOY -->
   <section class="sec in" id="cuentas">
     <div class="sec-head">
-      <h2 class="d rv" data-en="Accounts I lead today">Cuentas que lidero hoy</h2>
+      <h2 class="d rv" data-en="Accounts I lead &lt;em&gt;today&lt;/em&gt;">Cuentas que lidero <em>hoy</em></h2>
       <p class="rv" data-en="On these accounts I&#39;m <b style=&quot;color:var(--ink)&quot;>Head of Creative Content &amp;amp; Brand Strategy</b>.">En estas cuentas soy <b style="color:var(--ink)">Head of Creative Content &amp; Brand Strategy</b>.</p>
     </div>
     <div class="leaders" id="leaders"></div>
@@ -917,13 +920,13 @@ const CASOS = [
     stats:[["+300%","ventas en agregadoras como Glovo"],["x1,6","ventas con las activaciones 360"],["7,5 M","alcance total"],["1,1 M","impacto con 60 influencers"]],
     media:[{yt:"AJ_NhyjShuE",t:"La llamada"},{yt:"_x7OwzwxrH0",t:"La compra"},{yt:"Rgy22oy24e4",t:"Las vacaciones"},{yt:"zhRwgVKg5n8",t:"La espera"},{yt:"W-9BTBGjxI0",t:"Televisión"},{yt:"jxDU0Pkp4uA",t:"La cena"}],
     perfil:"", caso:"https://brandcrops.com/proyectos/franui" },
-  { marca:"IHOP", tipo:"Lanzamiento", etiqueta:"Aterrizaje en España", anio:"2022–2024", tono:"#1C2A44",
+  { marca:"IHOP", tipo:"Lanzamiento", etiqueta:"Aterrizaje en España", anio:"2022–2024", tono:"#1C2A44", portada:"img/ihop-4.jpg",
     idea:"Pancakes, *not tortitas.*",
     estrategia:"El «gustillo»: pancakes que te dan gustillo estés donde estés. Una línea clara frente a la competencia, «Otros venden tortitas. Nosotros vendemos pancakes», y una americanidad sin bandera.",
     reto:"Lanzar por primera vez en España un icono americano, sacar el pancake de la categoría postre y normalizar pedir algo dulce a domicilio.",
     hice:"Estrategia de aterrizaje y ejecución en social con las redes abiertas desde cero: teaser «Estamos llegando a Madrid», shooting, creators y sorteos como «1 año de pancakes gratis».",
     stats:[], internas:[["1.106","seguidores orgánicos en dos meses"],["+75 K","personas alcanzadas"],["4,71%","engagement por post"]],
-    media:[{img:"img/ihop-granvia.jpg",t:"Lanzamiento"},{mp4:"video/ihop-stopmotion.mp4",poster:"img/ihop-stopmotion-poster.jpg",t:"Stop motion"},{img:"img/ihop-shoot-1.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-2.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-3.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-4.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-5.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-6.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-7.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-8.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-9.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-10.jpg",t:"Shooting 2024"},{img:"img/ihop-nam.jpg",t:"Ñam"},{img:"img/ihop-relojes.jpg",t:"A cualquier hora"},{img:"img/ihop-4.jpg",t:"Pancakes, not tortitas"},{img:"img/ihop-5.jpg",t:"Date un gustillo"}], perfil:"", caso:"" },
+    media:[{ig:"p/C4GfTjxNlUG",t:"Reels"},{ig:"p/C4Vk3qotdCy",t:"Reels"},{ig:"p/C3ARFpstX9q",t:"Reels"},{ig:"p/C3C5-oBNMZY",t:"Reels"},{ig:"p/CmYt5K4DUJ6",t:"Reels"},{ig:"p/C3udG9Ut5wE",t:"Reels"},{img:"img/ihop-granvia.jpg",t:"Lanzamiento"},{mp4:"video/ihop-stopmotion.mp4",poster:"img/ihop-stopmotion-poster.jpg",t:"Stop motion"},{img:"img/ihop-shoot-1.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-2.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-3.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-4.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-5.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-6.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-7.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-8.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-9.jpg",t:"Shooting 2024"},{img:"img/ihop-shoot-10.jpg",t:"Shooting 2024"},{img:"img/ihop-nam.jpg",t:"Ñam"},{img:"img/ihop-relojes.jpg",t:"A cualquier hora"},{img:"img/ihop-4.jpg",t:"Pancakes, not tortitas"},{img:"img/ihop-5.jpg",t:"Date un gustillo"}], perfil:"", caso:"" },
   { marca:"Tostado", tipo:"Lanzamiento", etiqueta:"Aterrizaje en Madrid", anio:"2025", tono:"#2B231C",
     idea:"No te calentamos la cabeza, *solo el tostado.*",
     estrategia:"«Tostado para ti» y un territorio propio, «Fast casual libre»: en Madrid, lo rápido no tiene por qué ser apurado. Un fast casual con alma de coffee house, entre el «me apetece» y el «me resuelve».",
@@ -1709,6 +1712,8 @@ const REELS = {
     ];
     /* Primero toda la Fashion Week (abre Mario Vaquerizo); luego el resto, por turnos */
     const out = fuentes.shift();
+    /* LOS40 Music Awards (noviembre 2026), lo más reciente: delante de todo (21-12-2026, Mariate) */
+    out.unshift({ig:"p/DgBBtBuOjtX", t:"LOS40 Music Awards"}, {ig:"p/DgDp_pZsT_i", t:"LOS40 Music Awards"}, {ig:"p/DgH4IfbhB5g", t:"LOS40 Music Awards"});
     for (let k = 0; fuentes.some(f => k < f.length); k++) fuentes.forEach(f => { if (f[k]) out.push(f[k]); });
     return out;
   })(),

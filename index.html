@@ -57,7 +57,7 @@ button{font:inherit;color:inherit}
 .cv-dl.agenda{margin-left:10px}
 .mono{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 section{scroll-margin-top:80px}
-.sec{padding-top:150px}
+.sec{padding-top:100px}/* antes 150px; 21-12-2026, Mariate: «demasiado hueco negro entre secciones» */
 #ahora{padding-top:64px}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:36px}
 .sec-head h2{font-size:clamp(52px,8.4vw,124px)}
@@ -339,8 +339,8 @@ section{scroll-margin-top:80px}
 .do .sec-head h2{font-size:clamp(52px,6.6vw,108px);max-width:16em}
 .do .sec-head{align-items:start}
 /* Social voice (20-12-2026, Mariate): titular arriba y texto debajo, alineado a la izquierda y con líneas largas (menos líneas, menos alto) */
-#hago{padding-top:100px}
-#hago + #campanas{padding-top:110px}
+#hago{padding-top:80px}
+#hago + #campanas{padding-top:80px}
 /* Título «Últimas campañas social first» más pequeño (20-12-2026, Mariate: «no como todo el título») */
 #campanas .sec-head h2{font-size:clamp(38px,5vw,76px);line-height:.95}
 #campanas .sec-head h2 em,#cuentas .sec-head h2 em{font-style:normal;color:var(--warm)}
@@ -373,9 +373,9 @@ section{scroll-margin-top:80px}
 @media (max-width:860px){.do-grid{grid-template-columns:1fr}.do-grid div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}.do-grid div{padding-bottom:24px}}
 
 /* Antes de los reels: tele de tubo */
-.tv{margin-top:150px;background:#151310;border-block:1px solid #2A251E;position:relative;overflow:hidden}
+.tv{margin-top:100px;background:#151310;border-block:1px solid #2A251E;position:relative;overflow:hidden}
 .tv::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgb(0 0 0 / .18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
-.tv .in{padding-block:100px;position:relative;z-index:1}
+.tv .in{padding-block:72px;position:relative;z-index:1}
 .tv-head{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:44px}
 .tv-head h2{font-family:"VT323",var(--f-mono);font-weight:400;font-size:clamp(56px,8vw,120px);line-height:.85;margin:0;color:#F2C46D;text-shadow:0 0 18px rgb(242 196 109 / .35);text-transform:uppercase}
 .tv-head p{margin:0;color:#B4A78F;max-width:30em}
@@ -391,7 +391,7 @@ section{scroll-margin-top:80px}
 .spot:focus-visible .cover{outline:2px solid #F2C46D}
 @media (max-width:860px){.tv-head{grid-template-columns:1fr}.spots{grid-template-columns:1fr 1fr}}
 /* Texto de «Antes de los reels» pegado al final del título (20-12-2026, Mariate) */
-@media (min-width:861px){.tv-head{display:flex;align-items:flex-end;gap:28px}.tv-head > div{flex:none}.tv-head h2{white-space:nowrap;font-size:clamp(44px,5.6vw,110px)}.tv-head p{flex:0 1 26em;min-width:15em;padding-bottom:.4em}}
+@media (min-width:861px){.tv-head{display:flex;align-items:flex-end;gap:28px}.tv-head > div{flex:none}.tv-head h2{white-space:nowrap;font-size:clamp(34px,4vw,72px)}.tv-head p{flex:0 1 26em;min-width:15em;padding-bottom:.4em}}
 
 /* Sobre mí */
 .about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:stretch}
@@ -425,7 +425,7 @@ section{scroll-margin-top:80px}
 .contact h2 a:hover{color:var(--warm)}
 .contact-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:36px}
 .email{font-family:var(--f-mono);font-size:16px;padding:12px 18px;border-radius:999px;background:var(--surface);user-select:all}
-footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:120px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:90px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);transition:all .25s;background:none;cursor:pointer}
 .btn:hover{border-color:var(--ink)}
@@ -574,12 +574,12 @@ dialog[open]{animation:open .5s var(--ease)}
     <div class="grid" id="grid"></div>
   </section>
 
-  <!-- ANTES DE LOS REELS -->
+  <!-- ANTES DE LAS REDES SOCIALES -->
   <section class="tv" id="antes-reels" aria-labelledby="antes">
     <div class="in">
       <div class="tv-head">
-        <div><span class="ch">CH 03 · CHILE 2013–2017</span><h2 id="antes" data-en="Before social media">Antes de las redes sociales</h2></div>
-        <p data-en="When a spot lasted 30 seconds and nobody scrolled. My copywriting years at McCann, DDB and Aldea. A different audience, the same insights.">Cuando un spot duraba 30 segundos y nadie hacía scroll. Mis años de copy en McCann, DDB y Aldea. Otro público, mismos insights.</p>
+        <div><h2 id="antes" data-en="Before social media">Antes de las redes sociales</h2></div>
+        <p data-en="When a spot lasted 30 seconds and nobody scrolled. My years in Chile as a copywriter at McCann, DDB and Aldea. A different audience, the same insights.">Cuando un spot duraba 30 segundos y nadie hacía scroll. Mis años en Chile como copy en McCann, DDB y Aldea. Otro público, mismos insights.</p>
       </div>
       <div class="spots" id="spots"></div>
     </div>
